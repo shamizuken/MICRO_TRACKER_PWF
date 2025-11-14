@@ -1,0 +1,38 @@
+<html>
+<head>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+ <section aria-labelledby="tracker-title">
+  <h1 id="tracker-title">Micro-Tracker de ce que je dis en une journée</h1>
+
+  <article>
+    <h2>Références à "Community"</h2>
+    <p>Réfs : <strong id="refs-value">0</strong></p>
+    <button id="btn-refs">+1</button>
+  </article>
+
+  <article>
+    <h2>Commentaires sarcastiques</h2>
+    <p>Sarcasmes : <strong id="sarcasm-value">0</strong></p>
+    <button id="btn-sarcasm">+1</button>
+  </article>
+
+  <article>
+    <h2>Plaintes</h2>
+    <p>Soupirs : <strong id="complain-value">0</strong></p>
+    <button id="btn-complain">+1</button>
+  </article>
+
+  <p>Total : <strong id="total-value">0</strong></p>
+  <p id="goal-message" role="status" aria-live="polite"></p>
+
+  <button id="btn-reset">Réinitialiser</button>
+</section>
+ 
+    <script src="counter.js"></script>
+</body>
+ 
+</html>
+ 
